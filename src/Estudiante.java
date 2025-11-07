@@ -32,7 +32,7 @@ public class Estudiante {
     public double getNota() {
         return nota;
     }
-
+    //validamos que la nota esté entre 0 y 10
     public void setNota(double nota) {
         if (nota >= 0 && nota <=10){
             this.nota = nota;
